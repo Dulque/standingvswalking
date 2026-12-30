@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+Thumbs.db
+activity_dataset_old/
+webcam_dataset/
+outputs/snapshot_*.jpg
+outputs/pose_snapshot_*.jpg

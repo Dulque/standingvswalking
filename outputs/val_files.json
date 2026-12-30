@@ -1,0 +1,138 @@
+[
+  {
+    "path": "activity_dataset\\standing\\standing_002.jpg",
+    "label": "standing"
+  },
+  {
+    "path": "activity_dataset\\walking\\walking_007.jpg",
+    "label": "walking"
+  },
+  {
+    "path": "activity_dataset\\walking\\walking_062.jpg",
+    "label": "walking"
+  },
+  {
+    "path": "activity_dataset\\standing\\standing_052.jpg",
+    "label": "standing"
+  },
+  {
+    "path": "activity_dataset\\standing\\standing_023.jpg",
+    "label": "standing"
+  },
+  {
+    "path": "activity_dataset\\standing\\standing_079.jpg",
+    "label": "standing"
+  },
+  {
+    "path": "activity_dataset\\walking\\walking_028.jpg",
+    "label": "walking"
+  },
+  {
+    "path": "activity_dataset\\standing\\standing_051.jpg",
+    "label": "standing"
+  },
+  {
+    "path": "activity_dataset\\walking\\walking_004.jpg",
+    "label": "walking"
+  },
+  {
+    "path": "activity_dataset\\walking\\walking_064.jpg",
+    "label": "walking"
+  },
+  {
+    "path": "activity_dataset\\walking\\walking_008.jpg",
+    "label": "walking"
+  },
+  {
+    "path": "activity_dataset\\walking\\walking_070.jpg",
+    "label": "walking"
+  },
+  {
+    "path": "activity_dataset\\standing\\standing_074.jpg",
+    "label": "standing"
+  },
+  {
+    "path": "activity_dataset\\walking\\walking_010.jpg",
+    "label": "walking"
+  },
+  {
+    "path": "activity_dataset\\walking\\walking_071.jpg",
+    "label": "walking"
+  },
+  {
+    "path": "activity_dataset\\standing\\standing_073.jpg",
+    "label": "standing"
+  },
+  {
+    "path": "activity_dataset\\standing\\standing_037.jpg",
+    "label": "standing"
+  },
+  {
+    "path": "activity_dataset\\standing\\standing_014.jpg",
+    "label": "standing"
+  },
+  {
+    "path": "activity_dataset\\standing\\standing_029.jpg",
+    "label": "standing"
+  },
+  {
+    "path": "activity_dataset\\walking\\walking_000.jpg",
+    "label": "walking"
+  },
+  {
+    "path": "activity_dataset\\standing\\standing_071.jpg",
+    "label": "standing"
+  },
+  {
+    "path": "activity_dataset\\standing\\standing_059.jpg",
+    "label": "standing"
+  },
+  {
+    "path": "activity_dataset\\walking\\walking_034.jpg",
+    "label": "walking"
+  },
+  {
+    "path": "activity_dataset\\standing\\standing_063.jpg",
+    "label": "standing"
+  },
+  {
+    "path": "activity_dataset\\standing\\standing_021.jpg",
+    "label": "standing"
+  },
+  {
+    "path": "activity_dataset\\walking\\walking_040.jpg",
+    "label": "walking"
+  },
+  {
+    "path": "activity_dataset\\walking\\walking_032.jpg",
+    "label": "walking"
+  },
+  {
+    "path": "activity_dataset\\standing\\standing_020.jpg",
+    "label": "standing"
+  },
+  {
+    "path": "activity_dataset\\walking\\walking_014.jpg",
+    "label": "walking"
+  },
+  {
+    "path": "activity_dataset\\standing\\standing_001.jpg",
+    "label": "standing"
+  },
+  {
+    "path": "activity_dataset\\walking\\walking_044.jpg",
+    "label": "walking"
+  },
+  {
+    "path": "activity_dataset\\standing\\standing_060.jpg",
+    "label": "standing"
+  },
+  {
+    "path": "activity_dataset\\walking\\walking_059.jpg",
+    "label": "walking"
+  },
+  {
+    "path": "activity_dataset\\walking\\walking_075.jpg",
+    "label": "walking"
+  }
+]

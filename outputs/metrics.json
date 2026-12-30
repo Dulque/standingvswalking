@@ -1,0 +1,100 @@
+{
+  "selected_stage": "stage2_finetuned",
+  "preprocessing": "mediapipe_person_crop",
+  "person_cropped_count": 163,
+  "seed": 42,
+  "img_size": [
+    224,
+    224
+  ],
+  "batch_size": 16,
+  "train_count": 136,
+  "val_count": 34,
+  "stage1_val_accuracy": 0.7941,
+  "stage1_val_loss": 0.4726,
+  "stage2_val_accuracy": 0.8235,
+  "stage2_val_loss": 0.4318,
+  "final_val_accuracy": 0.8235,
+  "final_val_loss": 0.4318,
+  "confusion_matrix": [
+    [
+      14,
+      3
+    ],
+    [
+      3,
+      14
+    ]
+  ],
+  "classification_report": {
+    "Standing": {
+      "precision": 0.8235294117647058,
+      "recall": 0.8235294117647058,
+      "f1-score": 0.8235294117647058,
+      "support": 17.0
+    },
+    "Walking": {
+      "precision": 0.8235294117647058,
+      "recall": 0.8235294117647058,
+      "f1-score": 0.8235294117647058,
+      "support": 17.0
+    },
+    "accuracy": 0.8235294117647058,
+    "macro avg": {
+      "precision": 0.8235294117647058,
+      "recall": 0.8235294117647058,
+      "f1-score": 0.8235294117647058,
+      "support": 34.0
+    },
+    "weighted avg": {
+      "precision": 0.8235294117647058,
+      "recall": 0.8235294117647058,
+      "f1-score": 0.8235294117647058,
+      "support": 34.0
+    }
+  },
+  "background_bias_audit": {
+    "blank_white": 0.2375,
+    "blank_gray": 0.2792,
+    "blank_dark": 0.3801,
+    "blank_green": 0.2661
+  },
+  "misclassified": [
+    {
+      "file": "standing/standing_023.jpg",
+      "true": "standing",
+      "pred": "walking",
+      "walking_prob": 0.6437
+    },
+    {
+      "file": "walking/walking_064.jpg",
+      "true": "walking",
+      "pred": "standing",
+      "walking_prob": 0.1848
+    },
+    {
+      "file": "walking/walking_008.jpg",
+      "true": "walking",
+      "pred": "standing",
+      "walking_prob": 0.3411
+    },
+    {
+      "file": "standing/standing_029.jpg",
+      "true": "standing",
+      "pred": "walking",
+      "walking_prob": 0.5834
+    },
+    {
+      "file": "walking/walking_034.jpg",
+      "true": "walking",
+      "pred": "standing",
+      "walking_prob": 0.1583
+    },
+    {
+      "file": "standing/standing_001.jpg",
+      "true": "standing",
+      "pred": "walking",
+      "walking_prob": 0.9459
+    }
+  ]
+}
